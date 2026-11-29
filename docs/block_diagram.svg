@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 470" width="980" height="470" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="980" height="470" fill="#ffffff"/>
+<defs>
+<marker id="a_333" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<marker id="a_c0602a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c0602a"/></marker>
+<marker id="a_1f78b4" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f78b4"/></marker>
+</defs>
+<text x="490" y="26" text-anchor="middle" font-size="17" font-weight="700" fill="#111">STM32G030 USB-UART Development Board - block diagram (Rev A)</text>
+<rect x="20" y="165" width="120" height="110" rx="6" fill="#e8f3fb" stroke="#1f78b4" stroke-width="1.6"/>
+<text x="80" y="185" text-anchor="middle" font-size="13" font-weight="700" fill="#111">J1 USB-C</text>
+<text x="80" y="203" text-anchor="middle" font-size="11" fill="#333">USB 2.0 device (UFP)</text>
+<text x="80" y="218" text-anchor="middle" font-size="11" fill="#333">CC1/CC2: 5.1k Rd</text>
+<text x="80" y="233" text-anchor="middle" font-size="11" fill="#333">HRO TYPE-C-31-M-12</text>
+<text x="80" y="248" text-anchor="middle" font-size="11" fill="#333">no USB-PD</text>
+<rect x="200" y="60" width="140" height="70" rx="6" fill="#fdf1e6" stroke="#c0602a" stroke-width="1.6"/>
+<text x="270" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#111">F1 PPTC + D1</text>
+<text x="270" y="98" text-anchor="middle" font-size="11" fill="#333">500 mA hold / 1 A trip</text>
+<text x="270" y="113" text-anchor="middle" font-size="11" fill="#333">B5819W reverse block</text>
+<rect x="200" y="200" width="140" height="70" rx="6" fill="#e8f3fb" stroke="#1f78b4" stroke-width="1.6"/>
+<text x="270" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#111">U1 USBLC6-2SC6</text>
+<text x="270" y="238" text-anchor="middle" font-size="11" fill="#333">ESD, flow-through</text>
+<text x="270" y="253" text-anchor="middle" font-size="11" fill="#333">D+/D- + VBUS clamp</text>
+<rect x="400" y="60" width="140" height="70" rx="6" fill="#fdf1e6" stroke="#c0602a" stroke-width="1.6"/>
+<text x="470" y="80" text-anchor="middle" font-size="13" font-weight="700" fill="#111">U4 AP2112K-3.3</text>
+<text x="470" y="98" text-anchor="middle" font-size="11" fill="#333">LDO, 600 mA max</text>
+<text x="470" y="113" text-anchor="middle" font-size="11" fill="#333">4.7 uF in / 1 uF out</text>
+<rect x="400" y="200" width="140" height="70" rx="6" fill="#e8f3fb" stroke="#1f78b4" stroke-width="1.6"/>
+<text x="470" y="220" text-anchor="middle" font-size="13" font-weight="700" fill="#111">U2 CH340C</text>
+<text x="470" y="238" text-anchor="middle" font-size="11" fill="#333">USB-UART, no crystal</text>
+<text x="470" y="253" text-anchor="middle" font-size="11" fill="#333">VCC = V3 = 3.3 V</text>
+<rect x="600" y="175" width="160" height="150" rx="6" fill="#eaf6ec" stroke="#2e8b57" stroke-width="1.6"/>
+<text x="680" y="195" text-anchor="middle" font-size="13" font-weight="700" fill="#111">U3 STM32G030F6P6</text>
+<text x="680" y="213" text-anchor="middle" font-size="11" fill="#333">Cortex-M0+ 64 MHz</text>
+<text x="680" y="228" text-anchor="middle" font-size="11" fill="#333">32 KB flash, 8 KB RAM</text>
+<text x="680" y="243" text-anchor="middle" font-size="11" fill="#333">100 nF + 4.7 uF at VDD</text>
+<text x="680" y="258" text-anchor="middle" font-size="11" fill="#333">USART2 PA2 / PA3</text>
+<text x="680" y="273" text-anchor="middle" font-size="11" fill="#333">SWD PA13 / PA14</text>
+<text x="680" y="288" text-anchor="middle" font-size="11" fill="#333">user LED PA4</text>
+<rect x="820" y="55" width="140" height="64" rx="6" fill="#f6f0fa" stroke="#7d4fa0" stroke-width="1.6"/>
+<text x="890" y="75" text-anchor="middle" font-size="13" font-weight="700" fill="#111">J3 GPIO 1x8</text>
+<text x="890" y="93" text-anchor="middle" font-size="11" fill="#333">5V GND A1 A0 3V3</text>
+<text x="890" y="108" text-anchor="middle" font-size="11" fill="#333">C15 C14 B7</text>
+<rect x="820" y="135" width="140" height="64" rx="6" fill="#f6f0fa" stroke="#7d4fa0" stroke-width="1.6"/>
+<text x="890" y="155" text-anchor="middle" font-size="13" font-weight="700" fill="#111">J4 GPIO 1x8</text>
+<text x="890" y="173" text-anchor="middle" font-size="11" fill="#333">GND A5 A6 A7 B0</text>
+<text x="890" y="188" text-anchor="middle" font-size="11" fill="#333">A11 A12 B6</text>
+<rect x="820" y="215" width="140" height="64" rx="6" fill="#f6f0fa" stroke="#7d4fa0" stroke-width="1.6"/>
+<text x="890" y="235" text-anchor="middle" font-size="13" font-weight="700" fill="#111">J2 SWD 1x5</text>
+<text x="890" y="253" text-anchor="middle" font-size="11" fill="#333">3V3 SWDIO SWCLK</text>
+<text x="890" y="268" text-anchor="middle" font-size="11" fill="#333">NRST GND</text>
+<rect x="810" y="295" width="160" height="64" rx="6" fill="#f6f0fa" stroke="#7d4fa0" stroke-width="1.6"/>
+<text x="890" y="315" text-anchor="middle" font-size="13" font-weight="700" fill="#111">SW1 RESET / SW2 BOOT</text>
+<text x="890" y="333" text-anchor="middle" font-size="11" fill="#333">NRST + 100 nF</text>
+<text x="890" y="348" text-anchor="middle" font-size="11" fill="#333">BOOT0 = PA14 via 1k</text>
+<rect x="400" y="360" width="140" height="64" rx="6" fill="#f6f0fa" stroke="#7d4fa0" stroke-width="1.6"/>
+<text x="470" y="380" text-anchor="middle" font-size="13" font-weight="700" fill="#111">LEDs</text>
+<text x="470" y="398" text-anchor="middle" font-size="11" fill="#333">D2 power (3V3, 1k)</text>
+<text x="470" y="413" text-anchor="middle" font-size="11" fill="#333">D3 user (PA4, 1k)</text>
+<rect x="600" y="360" width="160" height="64" rx="6" fill="#f6f0fa" stroke="#7d4fa0" stroke-width="1.6"/>
+<text x="680" y="380" text-anchor="middle" font-size="13" font-weight="700" fill="#111">Test pads TP1..TP8</text>
+<text x="680" y="398" text-anchor="middle" font-size="11" fill="#333">5V 3V3 GND TX RX</text>
+<text x="680" y="413" text-anchor="middle" font-size="11" fill="#333">NRST SWDIO SWCLK</text>
+<path d="M140,185 L170,185 L170,95 L198,95" fill="none" stroke="#c0602a" stroke-width="2" marker-end="url(#a_c0602a)"/>
+<text x="146" y="178" font-size="11" fill="#c0602a">VBUS</text>
+<path d="M340,95 L398,95" fill="none" stroke="#c0602a" stroke-width="2" marker-end="url(#a_c0602a)"/>
+<text x="352" y="88" font-size="11" fill="#c0602a">+5V</text>
+<path d="M540,95 L680,95 L680,173" fill="none" stroke="#c0602a" stroke-width="2" marker-end="url(#a_c0602a)"/>
+<text x="556" y="88" font-size="11" fill="#c0602a">+3V3</text>
+<path d="M575,95 L575,185 L470,185 L470,198" fill="none" stroke="#c0602a" stroke-width="2" marker-end="url(#a_c0602a)"/>
+<path d="M680,95 L818,95" fill="none" stroke="#c0602a" stroke-width="2" marker-end="url(#a_c0602a)"/>
+<path d="M370,95 L370,42 L890,42 L890,53" fill="none" stroke="#c0602a" stroke-width="2" marker-end="url(#a_c0602a)"/>
+<text x="600" y="36" font-size="11" fill="#c0602a">+5V to J3</text>
+<path d="M140,235 L198,235" fill="none" stroke="#1f78b4" stroke-width="2" marker-end="url(#a_1f78b4)"/>
+<text x="147" y="228" font-size="11" fill="#1f78b4">D+/D-</text>
+<path d="M340,235 L398,235" fill="none" stroke="#1f78b4" stroke-width="2" marker-end="url(#a_1f78b4)"/>
+<text x="356" y="228" font-size="11" fill="#1f78b4">pair</text>
+<path d="M540,222 L598,222" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a_333)"/>
+<text x="542" y="215" font-size="11" fill="#333">TXD -> PA3</text>
+<path d="M598,250 L542,250" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a_333)"/>
+<text x="542" y="264" font-size="11" fill="#333">PA2 -> RXD</text>
+<path d="M760,200 L790,200 L790,170 L818,170" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a_333)"/>
+<path d="M760,247 L818,247" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a_333)"/>
+<path d="M760,300 L790,300 L790,327 L818,327" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a_333)"/>
+<path d="M620,325 L620,342 L470,342 L470,358" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a_333)"/>
+<path d="M700,325 L700,358" fill="none" stroke="#333" stroke-width="2" marker-end="url(#a_333)"/>
+<text x="20" y="455" font-size="11" fill="#333">2-layer FR-4, 1.6 mm, 55 x 40 mm. L1 (top): parts, signals, power, GND pour. L2 (bottom): GND reference plane, only 8.3 mm of short jumpers.</text>
+</svg>

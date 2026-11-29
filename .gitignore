@@ -1,0 +1,25 @@
+# KiCad backups, caches, lock files and local settings
+*-backups/
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.kicad_sym-bak
+*.bak
+*.lck
+~*.lck
+_autosave-*
+\#auto_saved_files#
+fp-info-cache
+*.kicad_prl
+
+# Generated intermediates
+*.tmp
+*.log
+__pycache__/
+*.pyc
+
+# OS / editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

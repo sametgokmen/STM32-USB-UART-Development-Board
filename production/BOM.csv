@@ -1,0 +1,19 @@
+Item,Reference,Qty,Value,Description,Manufacturer,MPN,LCSC,Package,Assembly,Part data status
+1,C1 C6,2,4.7uF,Capacitor 4.7uF 16V X5R 0603,Samsung,CL10A475KO8NNNC,C19666,C_0603_1608Metric,SMT (in CPL),verified on LCSC/JLCPCB part page
+2,C2,1,1uF,Capacitor 1uF 50V X5R 0603,Samsung,CL10A105KB8NNNC,C15849,C_0603_1608Metric,SMT (in CPL),verified on LCSC/JLCPCB part page
+3,C3 C5 C7,3,100nF,Capacitor 100nF 50V X7R 0603,YAGEO,CC0603KRX7R9BB104,C14663,C_0603_1608Metric,SMT (in CPL),verified on LCSC/JLCPCB part page
+4,D1,1,B5819W,Schottky diode 40V 1A SOD-123,JSCJ,B5819W SL,C8598,D_SOD-123,SMT (in CPL),verified on LCSC/JLCPCB part page
+5,D2 D3,2,Red,LED red 0603,Hubei KENTO,KT-0603R,C2286,LED_0603_1608Metric,SMT (in CPL),verified on LCSC/JLCPCB part page
+6,F1,1,500mA hold 6V,"PPTC resettable fuse 500mA hold / 1A trip, 6V, 1206",RUILON,SMD1206P050TF,C20799,Fuse_1206_3216Metric,SMT (in CPL),verified on LCSC/JLCPCB part page
+7,J1,1,USB-C 16P,"USB Type-C receptacle, USB 2.0, 16 pin SMD",Korean Hroparts Elec,TYPE-C-31-M-12,C165948,USB_C_Receptacle_HRO_TYPE-C-31-M-12_EdgeTrim,SMT (in CPL),verified on LCSC/JLCPCB part page
+8,J2,1,SWD,Pin header 1x05 2.54mm vertical,generic,,,PinHeader_1x05_P2.54mm_Vertical,"THT, hand solder (not in CPL)","generic part, no LCSC number assigned"
+9,J3,1,GPIO_TOP,Pin header 1x08 2.54mm vertical,generic,,,PinHeader_1x08_P2.54mm_Vertical,"THT, hand solder (not in CPL)","generic part, no LCSC number assigned"
+10,J4,1,GPIO_BOTTOM,Pin header 1x08 2.54mm vertical,generic,,,PinHeader_1x08_P2.54mm_Vertical,"THT, hand solder (not in CPL)","generic part, no LCSC number assigned"
+11,R1 R2,2,5.1k 1%,Resistor 5.1k 1% 0603,UNI-ROYAL,0603WAF5101T5E,C23186,R_0603_1608Metric,SMT (in CPL),verified on LCSC/JLCPCB part page
+12,R3 R4 R5,3,1k,Resistor 1k 1% 0603,UNI-ROYAL,0603WAF1001T5E,C21190,R_0603_1608Metric,SMT (in CPL),verified on LCSC/JLCPCB part page
+13,SW1,1,RESET,Tactile switch 5.1x5.1mm SMD,XKB Connection,TS-1187A-B-A-B,C318884,SW_Push_1P1T_XKB_TS-1187A,SMT (in CPL),verified on LCSC/JLCPCB part page
+14,SW2,1,BOOT,Tactile switch 5.1x5.1mm SMD,XKB Connection,TS-1187A-B-A-B,C318884,SW_Push_1P1T_XKB_TS-1187A,SMT (in CPL),verified on LCSC/JLCPCB part page
+15,U1,1,USBLC6-2SC6,"USB ESD protection, 2 lines + VBUS",STMicroelectronics,USBLC6-2SC6,C7519,SOT-23-6_USBLC6_FlowThrough,SMT (in CPL),verified on LCSC/JLCPCB part page
+16,U2,1,CH340C,"USB to UART bridge, internal oscillator",WCH,CH340C,C84681,SOIC-16_3.9x9.9mm_P1.27mm,SMT (in CPL),verified on LCSC/JLCPCB part page
+17,U3,1,STM32G030F6P6,MCU Cortex-M0+ 64MHz 32KB flash 8KB RAM TSSOP-20,STMicroelectronics,STM32G030F6P6TR,C529330,TSSOP-20_4.4x6.5mm_P0.65mm,SMT (in CPL),verified on LCSC/JLCPCB part page
+18,U4,1,AP2112K-3.3,LDO 3.3V 600mA SOT-23-5,Diodes Inc.,AP2112K-3.3TRG1,C51118,SOT-23-5,SMT (in CPL),verified on LCSC/JLCPCB part page

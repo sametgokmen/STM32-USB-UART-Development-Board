@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "STM32_USB_UART")(type "KiCad")(uri "${KIPRJMOD}/libraries/STM32_USB_UART.pretty")(options "")(descr "Project footprints"))
+)

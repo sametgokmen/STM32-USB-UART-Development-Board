@@ -906,7 +906,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 127 101.6 0)
       (effects
         (font
@@ -1246,7 +1246,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 96.52 76.2 0)
       (effects
         (font

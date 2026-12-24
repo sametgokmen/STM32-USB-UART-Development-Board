@@ -3032,7 +3032,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 45.72 96.52 0)
       (effects
         (font
@@ -3527,7 +3527,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 81.28 124.46 0)
       (effects
         (font
@@ -3722,7 +3722,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 93.98 124.46 0)
       (effects
         (font
@@ -3917,7 +3917,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 106.68 96.52 0)
       (effects
         (font
@@ -4260,7 +4260,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 132.08 50.8 0)
       (effects
         (font
@@ -4434,7 +4434,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 157.48 50.8 0)
       (effects
         (font
@@ -4539,7 +4539,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 165.1 63.5 0)
       (effects
         (font
@@ -4782,7 +4782,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 185.42 53.34 0)
       (effects
         (font
@@ -5038,7 +5038,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 205.74 63.5 0)
       (effects
         (font
@@ -5281,7 +5281,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 228.6 58.42 0)
       (effects
         (font
@@ -5455,7 +5455,7 @@
         (hide yes)
       )
     )
-    (property "Verification" "verified on LCSC/JLCPCB part page"
+    (property "Verification" "LCSC number matched by web search - confirm before ordering"
       (at 228.6 73.66 0)
       (effects
         (font
